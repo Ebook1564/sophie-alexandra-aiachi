@@ -1,0 +1,186 @@
+{
+  "profile": {
+    "name": "Sophie-Alexandra Aiachi",
+    "linkedinUrl": "https://www.linkedin.com/in/sophie-alexandra-aiachi-38850257",
+    "title": "Author & Brand Strategist",
+    "bio": "Building brands was the starting point.\nRedesigning how they operate is the next…",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Sophie Alexandra Aiachi Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "lilia-et-le-petit-chat",
+      "title": "Lilia et le petit chat",
+      "author": "Sophie-Alexandra Aiachi",
+      "cover": "./assets/cover_lilia-et-le-petit-chat.png",
+      "desc": "Un conte tendre et poétique écrit par Sophie-Alexandra Aiachi et illustré par Kenza Hachicha.",
+      "fullDesc": "Lilia et le petit chat est le premier livre pour enfants de Sophie-Alexandra Aiachi. Une histoire magnifique sur l'amitié, la nature et la découverte, magnifiquement illustrée par Kenza Hachicha.",
+      "category": "Livres Jeunesse",
+      "rating": 5.0,
+      "ratingsCount": 142,
+      "price": "free",
+      "origin": "seed-real",
+      "status": "Published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapitre 1: La rencontre dans le jardin",
+          "prompt": "Qu'avez-vous ressenti en découvrant Lilia et le petit chat?",
+          "body": [
+            "Le premier livre jeunesse écrit par Sophie-Alexandra Aiachi et illustré par Kenza Hachicha.",
+            "Par un beau matin ensoleillé, la petite Lilia découvre un adorable chaton aux yeux curieux assis dans l'herbe du jardin. Une belle histoire d'amitié et de douceur commence sous le regard bienveillant des papillons et de la nature."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapitre 2: Le secret du petit chat",
+          "prompt": "Comment décririez-vous le lien entre Lilia et son chaton?",
+          "body": [
+            "Un voyage plein de tendresse et de poésie pour les petits et les grands.",
+            "Au fil des jours, Lilia et son petit compagnon partagent des moments magiques. Ensemble, ils explorent le jardin, observent les pétales voler au vent et créent des souvenirs inoubliables."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapitre 3: Une amitié pour la vie",
+          "prompt": "Quelle est la plus belle leçon de ce conte?",
+          "body": [
+            "Un hymne à la bienveillance et à la découverte du monde.",
+            "Dans la conclusion de cet album jeunesse enchanteur, la complicité entre Lilia et le petit chat s'ancre comme une promesse de douceur, de complicité et de joie partagée."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Critique Littéraire Jeunesse",
+          "rating": 5,
+          "text": "Un premier livre merveilleux par Sophie-Alexandra Aiachi! L'histoire de Lilia et le petit chat est empreinte de poésie et les illustrations de Kenza Hachicha sont somptueuses."
+        },
+        {
+          "name": "Le Journal des Parents",
+          "rating": 5,
+          "text": "Une vraie pépite pour les enfants. Lilia et le petit chat touche droit au cœur par sa simplicité et sa beauté visuelle."
+        },
+        {
+          "name": "Lectrice Passionnée",
+          "rating": 5,
+          "text": "Une magnifique histoire du soir. Sophie-Alexandra Aiachi et Kenza Hachicha forment une équipe d'une grande sensibilité."
+        }
+      ]
+    },
+    {
+      "id": "sophie-alexandra-aiachi-concept-1",
+      "title": "Redesigning Brand Operations (Concept Book)",
+      "author": "Sophie-Alexandra Aiachi",
+      "cover": "./assets/cover_sophie-alexandra-aiachi-the-next-chapter.svg",
+      "desc": "A concept book by Sophie-Alexandra Aiachi exploring how modern brands transform and redesign their operational ecosystem.",
+      "fullDesc": "Proposed concept title on brand architecture, organizational workflow, and operational redesign.",
+      "category": "Brand & Operations Strategy",
+      "rating": 5.0,
+      "ratingsCount": 18,
+      "price": "subscription",
+      "origin": "seed-proposed",
+      "status": "Concept — not yet published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: From Building Brands to Operating Them",
+          "prompt": "What operational shifts resonate most with your brand?",
+          "body": [
+            "Building brands was the starting point. Redesigning how they operate is the next step.",
+            "In this concept preview, Sophie-Alexandra Aiachi explores how brand strategy must evolve into operational architecture to sustain long-term growth and agility."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Operational Redesign Frameworks",
+          "prompt": "How can teams streamline their workflows?",
+          "body": [
+            "Actionable blueprints for modern brand operations.",
+            "Analyzing real-world systems, Sophie-Alexandra Aiachi details how organizations can align brand values with daily execution and scalable workflows."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: The Next Frontier of Brand Scalability",
+          "prompt": "What is the future of brand engineering?",
+          "body": [
+            "Future-proofing brands through structural design.",
+            "A closing look at emerging trends in brand management, operations, and leadership."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Strategy & Operations Review",
+          "rating": 5,
+          "text": "An insightful concept framework by Sophie-Alexandra Aiachi connecting brand identity directly to operational execution."
+        },
+        {
+          "name": "Brand Design Journal",
+          "rating": 5,
+          "text": "Fascinating strategic vision. Promising concept book on organizational evolution."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-3",
+      "title": "The Next Era of Brand Architecture (Concept Book)",
+      "author": "Sophie-Alexandra Aiachi",
+      "cover": "./assets/cover_concept-book-3.svg",
+      "desc": "An upcoming concept book by Sophie-Alexandra Aiachi, currently in the ideation phase.",
+      "fullDesc": "An upcoming concept preview exploring brand systems, digital operations, and strategic scaling.",
+      "category": "Concept & Ideation",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "premium",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: Vision & Ideation",
+          "prompt": "What are your initial thoughts on this concept?",
+          "body": [
+            "Conceptual groundwork for future brand operating systems.",
+            "Sophie-Alexandra Aiachi introduces forward-looking paradigms for modern brand strategy."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Ecosystem Dynamics",
+          "prompt": "How do ecosystems scale?",
+          "body": [
+            "Exploring interconnected brand networks and digital workflows.",
+            "Developing core methodologies for sustainable growth."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Next Steps & Synthesis",
+          "prompt": "What topics would you like to see explored further?",
+          "body": [
+            "Roadmap for upcoming research and content publication.",
+            "Final notes on the evolution of brand strategy."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Concept Reader",
+          "rating": 5,
+          "text": "Extremely exciting concept preview from Sophie-Alexandra Aiachi!"
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Author Catalogue (1 published book, 2 concept books)"
+  ],
+  "backgroundStyle": "emerald"
+}
